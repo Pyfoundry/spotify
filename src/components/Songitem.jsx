@@ -2,7 +2,7 @@ import React, { useContext } from "react";
 import { PlayerContext } from "../context/PlayerContext";
 import { assets } from "../assets/assets";
 
-const SongItem = ({ index, name, image, desc, id, _id }) => {
+const Songitem = ({ index, name, image, desc, id, _id }) => {
   const { playWithId, track } = useContext(PlayerContext);
   const songId = _id || id;
 
@@ -35,4 +35,4 @@ const SongItem = ({ index, name, image, desc, id, _id }) => {
   );
 };
 
-export default SongItem;
+export default Songitem;

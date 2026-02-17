@@ -1,6 +1,6 @@
 import React, { useContext, useState } from "react";
 import Albumitem from "./Albumitem";
-import SongItem from "./SongItem";
+import SongItem from "./Songitem";
 import { PlayerContext } from "../context/PlayerContext";
 
 const DisplayHome = () => {
