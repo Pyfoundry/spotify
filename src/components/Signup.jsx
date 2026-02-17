@@ -10,10 +10,8 @@ const Signup = () => {
   const [step, setStep] = useState(1);
   const [showError, setShowError] = useState(false);
 
-  // 🚀 અહી આપણે setIsLoggedIn ઉમેર્યું જેથી એપને ખબર પડે કે તું અંદર આવી ગઈ છે!
-  const { setUser, setIsLoggedIn } = useContext(PlayerContext);
+  const { setUserData, setIsLoggedIn } = useContext(PlayerContext);
 
-  // 🚀 ડબલ ક્લિક રોકવા માટેનું નવું State
   const [isLoading, setIsLoading] = useState(false);
 
   // Form Data State
@@ -64,9 +62,9 @@ const Signup = () => {
 
   // 🚀 THE MAGIC: Connect to Backend API
   const submitSignup = async () => {
-    if (isLoading) return; // જો પહેલેથી લોડ થતું હોય તો અહીથી જ પાછા ફરો!
+    if (isLoading) return;
 
-    setIsLoading(true); // 🟢 બટનને "Signing up..." મોડમાં મૂકો
+    setIsLoading(true);
 
     try {
       const dob = `${formData.day} ${formData.month} ${formData.year}`;
@@ -80,7 +78,7 @@ const Signup = () => {
       };
 
       const response = await axios.post(
-        "http://localhost:4000/api/user/register",
+        "https://spotify-backend-gn7z.onrender.com/api/user/register",
         userData,
       );
 
@@ -89,10 +87,8 @@ const Signup = () => {
 
         localStorage.setItem("token", response.data.token);
 
-        // 🚀 હોમ પેજ પર સક્સેસફુલ એન્ટ્રી માટેના ૨ કમાન્ડ
-        setUser({ name: formData.name });
-        setIsLoggedIn(true); // આનાથી તારું હોમ પેજ 'Login' થયેલું દેખાશે!
-
+        setUserData({ name: formData.name });
+        setIsLoggedIn(true);
         navigate("/");
       } else {
         toast.error(response.data.message);
@@ -100,7 +96,7 @@ const Signup = () => {
     } catch (error) {
       toast.error(error.response?.data?.message || "Something went wrong!");
     } finally {
-      setIsLoading(false); // 🔴 કામ પતે એટલે બટન પાછું નોર્મલ કરી દો
+      setIsLoading(false);
     }
   };
 
@@ -376,7 +372,7 @@ const Signup = () => {
               .
             </p>
 
-            {/* 🚀 Loading state વારુ નવું બટન */}
+            {/*  Loading state વારુ નવું બટન */}
             <button
               onClick={submitSignup}
               disabled={isLoading}

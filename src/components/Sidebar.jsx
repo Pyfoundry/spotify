@@ -16,14 +16,13 @@ const Sidebar = ({ sidebarWidth }) => {
 
   return (
     <div className="w-full h-full p-2 flex flex-col gap-2 text-white hidden lg:flex relative">
-      {/* ✅ ફેરફાર: અહીં ગ્રેડિઅન્ટ બેકગ્રાઉન્ડ સેટ કર્યું છે */}
       <div
         className="rounded-lg h-full overflow-hidden flex flex-col relative"
         style={{
           background: `linear-gradient(180deg,  #30041fa5 0%, #085c5c77 100%)`,
         }}
       >
-        {/* ૧. Header Section */}
+        {/*  Header Section */}
         <div
           className={`p-4 flex items-center ${isCompact ? "justify-center" : "justify-between"}`}
         >
@@ -78,10 +77,9 @@ const Sidebar = ({ sidebarWidth }) => {
           )}
         </div>
 
-        {/* ૨. Playlist List Section */}
+        {/*  Playlist List Section */}
 
         <div className="flex-1 overflow-y-auto px-2 custom-scrollbar">
-          {/* --- A) COMPACT MODE (જ્યારે સાઇડબાર નાનું હોય) --- */}
           {isCompact ? (
             <div className="flex flex-col items-center gap-4 mt-4">
               {/* 1. Liked Songs Icon */}
@@ -154,7 +152,7 @@ const Sidebar = ({ sidebarWidth }) => {
                     Liked Songs
                   </p>
                   <p className="text-xs text-zinc-400">
-                    📌 {likedSongs.length} songs
+                    {likedSongs.length} songs
                   </p>
                 </div>
               </div>

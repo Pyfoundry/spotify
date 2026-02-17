@@ -3,7 +3,7 @@ import { assets } from "../assets/assets";
 import axios from "axios";
 
 const AddSong = () => {
-  const url = "http://localhost:4000"; // backend URL
+  const url = "https://spotify-backend-gn7z.onrender.com"; // backend URL
 
   const [imageFile, setImageFile] = useState(null);
   const [imagePreview, setImagePreview] = useState(null);
