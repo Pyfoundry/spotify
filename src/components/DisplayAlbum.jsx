@@ -80,11 +80,9 @@ const DisplayAlbum = () => {
   };
 
   return (
-    // ✅ FIX: -mx-6 અને -mt-2 થી ડાબી-જમણી બાજુની કાળી જગ્યા કવર થઈ જશે
     <div
       className="-mx-6 -mt-2 h-full overflow-auto relative scrollbar-hide select-none"
       style={{
-        // ✅ અહીં મેં albumData.bgColour કાઢી નાખ્યું છે, એટલે હવે હંમેશા Pink જ દેખાશે
         background: `linear-gradient(180deg, #7a2c5f4a 0%, #1149215b 100%)`,
       }}
     >

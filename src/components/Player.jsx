@@ -48,7 +48,7 @@ const Player = () => {
 
       // 🚀 2. API Call (With Demographic Data)
       try {
-        const backendUrl = url || "http://localhost:4000";
+        const backendUrl = url || "https://spotify-backend-gn7z.onrender.com";
 
         // 🪄 ટેસ્ટિંગ માટે: આપણે રેન્ડમલી નક્કી કરીએ છીએ કે આ ગીત કોણે વગાડ્યું
         const randomGender = Math.random() > 0.4 ? "Male" : "Female";

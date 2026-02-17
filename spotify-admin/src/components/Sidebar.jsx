@@ -1,6 +1,6 @@
 import React from "react";
 import { assets } from "../assets/assets";
-import { NavLink, useNavigate, Outlet } from "react-router-dom"; // ✅ Outlet ઉમેર્યું
+import { NavLink, useNavigate, Outlet } from "react-router-dom";
 
 const AdminPage = () => {
   const navigate = useNavigate();

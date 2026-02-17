@@ -9,7 +9,6 @@ const Login = ({ setToken }) => {
   const onSubmitHandler = async (e) => {
     e.preventDefault();
 
-    // ✅ હવે તારું પર્સનલ ઈમેલ અને પાસવર્ડ ચેક થશે!
     if (email === "priyaitaliya369@gmail.com" && password === "priya123") {
       const myToken = "admin-secret-token-123"; // ડમી સિક્રેટ કોડ
 
